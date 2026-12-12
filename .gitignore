@@ -1,0 +1,11 @@
+/data/
+/outputs/
+/figures/
+/scorer_results/
+/score.py
+/validation_predictions.csv
+/Freight_Rate_Report.pdf
+/.venv/
+__pycache__/
+*.pyc
+.DS_Store
