@@ -1,0 +1,24 @@
+{
+  "train_rows": 48000,
+  "validation_rows": 12000,
+  "train_dates": [
+    "2025-01-01 00:00:00",
+    "2025-10-31 00:00:00"
+  ],
+  "validation_dates": [
+    "2025-11-01 00:00:00",
+    "2025-12-31 00:00:00"
+  ],
+  "duplicate_rows": 0,
+  "missing_weight_train": 300,
+  "missing_weight_valid": 165,
+  "missing_market_index_train": 374,
+  "missing_market_index_valid": 249,
+  "negative_weight_train": 292,
+  "negative_weight_valid": 145,
+  "weight_capped_at_47500_train": 1204,
+  "suspected_label_outliers": 677,
+  "suspected_label_outliers_pct": 1.41,
+  "suspected_too_low": 337,
+  "suspected_too_high": 340
+}
