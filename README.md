@@ -68,6 +68,7 @@ Use **Python 3.13**. The reference run used NumPy 2.2.3, pandas 2.2.3, and Matpl
 
 1. Clone or download this repository and open a terminal in its root folder.
 2. Put the original `score.py` from the Spotter starter kit in the root. Create a `data/` folder and put these four original files in it: `train_test.csv`, `validation.csv`, `validation_predictions_template.csv`, and `december_chart_inputs.csv`.
+   If the downloaded filenames contain hyphens, rename them locally before running: `train-test.csv` → `train_test.csv`, `validation-predictions-template.csv` → `validation_predictions_template.csv`, and `december-chart-inputs.csv` → `december_chart_inputs.csv`. Leave `validation.csv` unchanged.
 3. Run these commands in order (PowerShell, Command Prompt, or Bash):
 
 ```text
